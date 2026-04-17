@@ -3,7 +3,7 @@ ini_set('display_errors', 1);
 ini_set('display_startup_errors', 1);
 error_reporting(E_ALL);
 
-require_once dirname(__DIR__) . '/_include/inc_config.php';
+require "_include/inc_config.php";
 //paremetre $_GET m=module et a=action
 if (!isset($_GET["m"]))
 	$_GET["m"]="_default";
