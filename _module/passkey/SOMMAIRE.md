@@ -96,6 +96,8 @@
 ### 5 - Modification de la base de donnée
 - La table user_credentials a été créé. Cette table est necessaire a la gestion des passkeys. Le Code SQL pour la créer est disponible dans le fichier userCredential.sql dans le dossier passkey.
 
+### 6 - Installation de la lib Webauthn 
+- Installation de la lib webAuthn via composer
 
 
 ### Modifications Mineures:

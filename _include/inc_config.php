@@ -56,10 +56,11 @@ require "../_include/_classe/mailengine.class.php";
 spl_autoload_register('monAutoLoad');
 
 $p=mysqli_connect(
-"localhost",
-"root",
-"",
-"unity");
+"bfyu9hojlknpqwr1myv2-mysql.services.clever-cloud.com",
+"ugs6nxihtigqs0kv",
+"15TDrvOlHct6l5YQH2kb",
+"bfyu9hojlknpqwr1myv2",
+3306);
 Entity::setLink($p);
 mysqli_set_charset($p, "utf8mb4" );
 

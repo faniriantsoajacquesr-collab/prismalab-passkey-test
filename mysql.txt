@@ -1,0 +1,9 @@
+MYSQL_ADDON_HOST=bfyu9hojlknpqwr1myv2-mysql.services.clever-cloud.com
+MYSQL_ADDON_DB=bfyu9hojlknpqwr1myv2
+MYSQL_ADDON_USER=ugs6nxihtigqs0kv
+MYSQL_ADDON_PORT=3306
+MYSQL_ADDON_PASSWORD=15TDrvOlHct6l5YQH2kb
+MYSQL_ADDON_URI=mysql://ugs6nxihtigqs0kv:15TDrvOlHct6l5YQH2kb@bfyu9hojlknpqwr1myv2-mysql.services.clever-cloud.com:3306/bfyu9hojlknpqwr1myv2
+Host
+bfyu9hojlknpqwr1myv2-mysql.services.clever-cloud.com
+Database Name
