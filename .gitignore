@@ -1,0 +1,12 @@
+vendor/
+composer.lock
+composer.json
+.env
+*.env
+config.local.php
+storage/
+cache
+public
+uploads
+.settings/mail_password.php
+.settings/sql_config.php

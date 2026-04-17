@@ -1,0 +1,8 @@
+User-Agent: *
+Sitemap: http://www.astrolab-univers.com/sitemap.txt
+Disallow: /.idea/
+Disallow: /.settings/
+Disallow: /_classe/
+Disallow: /_gabarit/
+Disallow: /_include/
+Disallow: /_sql/

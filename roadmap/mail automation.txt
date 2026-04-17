@@ -1,0 +1,7 @@
+﻿Pour l'heure, l'envois de requettes pour demander la mise en accessibilité est chronofage, compliqué, parfois paradoxalement inaccessible.
+
+Cela pourait être changé en proposant des campagnes d'envois de mails préremplis. Plus nombreux seront les gens à envoyer un mail pour demander à une société de corriger un bug d'accessibilité, plus la probabilité que cela soit fait augmente.
+
+Il faut donc simplifier le plus possible la démarche, en trouvant un moyens de préremplir un mail que chaque personne pourra facilement envoyer de ses adresses mails en un clique (via le lien a hrerf qui préremplis les sujets et corps des mails)
+
+cahiet des charges technique:

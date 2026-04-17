@@ -1,0 +1,7 @@
+﻿En sécurité, le principe d'un bug bounty est qu'une entreprise propose aux utilisateurs expérimentés de traquer les failles de sécurité sur un périmètre de leurs productions numérique.
+L'utilisateur qui trouve une faille et parviens à pratiquer l'eticall hacking reçoit une récompense (plus son rapport est précis et technique, permettant de corriger le bug, plus la récompense est importante.)
+
+Il n'existe aucun système gamifié en therme d'accessibilité, poussant à valoriser la formation des utilisateurs techniciens compétants.
+Cela pourrait également changer le rapport des entreprises au monde de l'accessibilité en créant une compétition, et modifiant la vision des entreprise sur les failles d'accessibilité. Les faire passer du statut de problèmes minoritaires et peu connus, en failles à combler et qu'il faudrait traquer plus que de les voir partout (aujourd'hui l'état est relativmeent catastrophique, il suffit de 30seconde sur le moindre site web pour trouver des failles en therme d'accessibilité)
+
+Structure technique:

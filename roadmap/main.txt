@@ -1,0 +1,38 @@
+﻿- sécuritée:
+trouver manière de faire périmer les token et les détruir
+	mettre en place des sécurité contre le clickjacking
+	créer un système commun au frame entier pour le salage des mots de passe
+	obtimiser sécurité avec le h.taccess pour bloquer les mauvaises URL et tentatives de pentest
+	voir si possible d'installer un url shortener pour masquer les paramètres GET.
+	continuer à tester le php maper (nominale pour le moment)
+vérifier l'anti cxrf
+
+- interface (générale):
+	modifier la couleur des liens lors du survole avec la souris
+		actuellement les liens deviennent jaune sur fond blanc se qui les rend illisible.
+	vérifier responsivité format mobile
+	ajouter le bouton pour écouter un article avec les voix webreader
+	Ajouter un module pour automatiser l'envoit de mail de demande de mise en conformité aux normes d'accessiblité, mail préremplie par le lien a href (road map séparée)
+	ajouter un module pour le bug bounty mais version accessiblité (road map séparée)
+
+- interface (administrateur):
+	ajouter une method pour bannir définitivement ou temporairement un utilisateur.
+
+- rédaction, contenu fixe:
+	page d'accueille index.php?m=_default&a=index)
+		renseigner les liens correct (twitch, youtube facebook twitter etc...)
+		Remplir text explicatif sur la newsletter (lorsque je m'inscrit je bénéficie d'un accet a la newsletter)
+	pages fixe html brute
+		rédiger les CGU
+		rédiger la page partenair IONOS.
+		rédiger la page coauteur framboise314 promotion de la libertée de création dans l'élevtronique et programation (mettre en avant indépendance, diversitée, capacitée techniques appliquées)
+		rédiger page partenaria ASTEC (promotion de l'indépendanse d'esprit, esprit critique, connaissances scientifique, accès a l'information...)
+	Sujets de rédaction, articles, obtimisation du classement:
+		travailler sur l'idée de catégorie jeux et jouets (petite enfance pour les croniques de flora si elle nous rejoins, a discuter quand on aura terminé le site.
+		travailler sur ne solussion pour les informations sur le développement et pour les techniciens.
+
+
+-- dernière modification : vendredi 16 décembre 2022
+		php maper ok, en fase de test étendu (prévision obtimistes pas de bug à priori)
+		ajout du pseudo comme élément de connection ok et sécurisé contre injection sql.
+

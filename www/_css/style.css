@@ -1,0 +1,499 @@
+/* Style pour tout ce qui apparait sur chaque page */
+
+*{
+	margin: 0;
+	padding: 0;
+}
+
+body {
+	font-family: "luciole";
+	background-color: #080025;
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	color: white;
+	}
+ 
+a {
+	text-decoration: none;
+	color: white;
+}
+
+h2,h1,h3,h4 {
+	text-shadow: 0 0 4px #f7a209, 0 0 8px #f7a209, 0 0 16px #f7a209;
+	color: #f9f9f9;
+}
+
+
+header {
+	box-shadow: 0 0 10px #2196f3, 0 0 20px #2196f3, 0 0 30px #2196f3;
+	border-bottom: solid 2px #daf3ff;
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	align-items: center;
+	flex-wrap: wrap;
+	margin-bottom: 2em;
+	text-align: center;
+	padding-left: 1em;
+	padding: 0.5em;
+}
+
+.button {
+	background-image: linear-gradient(to top right, #2196f3 0%, #153456, #2196f3);
+	border: 2px solid #daf3ff;
+	border-radius: 0.5em;
+	line-height: 1;
+	margin: 0.5em 0;
+	padding: 0.5em;
+	transition: 0.5s;
+	display: flex;
+	cursor: pointer;
+}
+
+.slide {
+	color: white;
+}
+
+.slide:hover,
+.slide:focus {
+	box-shadow: inset 18.5em 0 0 0 #167bdf,
+	0 0 5px #2196f3, 0 0 10px #2196f3, 0 0 15px #2196f3;
+}
+
+.nav{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.nav_div {
+    margin: 0 4em;
+    display: flex;
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+}
+
+.nav_ul {
+    width: 230px;
+    display: flex;
+    flex-direction: column;
+    margin-top: 2.5em;
+    background-color: #153456;
+    border-radius: 1.5em;
+    box-shadow: 0 0 5px #2196f3, 0 0 10px #2196f3, 0 0 20px #2196f3;
+    border: solid 2px #daf3ff;
+}
+
+.nav_ul div {
+    margin: 10px;
+    border: 2px solid #c9e0eb;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.nav_ul div:hover  {
+    border: 2px solid #daf3ff;
+    border-radius: 4px;
+    box-shadow: 0 0 5px #2196f3, 0 0 10px #2196f3, 0 0 15px #2196f3;
+    background-color: #34b1fd90;
+}
+
+.nav_ul p {
+    transition: 0.5s;
+    border-radius: 4px;
+    padding: 0.3em;
+}
+
+.menu {
+    display: none;
+    position: absolute;
+    padding: 10px;
+    list-style: none;
+  }
+  
+.menu-button {
+    border: none;
+    background-color: transparent;
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+    font-family: "Verdana";
+    text-shadow: 0 0 2px #f7a209, 0 0 4px #f7a209, 0 0 8px #f7a209;
+}
+
+.menu-button:hover{
+    cursor: pointer;
+}
+
+.arrow-down {
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s;
+    font-size: 16px;
+  }
+  
+.menu-button[aria-expanded="true"] .arrow-down {
+    transform: rotate(180deg);
+}
+
+main {
+	max-width: 1600px;
+	margin: 0 auto;
+	display: flex;
+	flex-direction: column;
+	text-align: start;
+}
+
+main h1 {
+	text-align: center;
+}
+
+main h2,h3,h4 {
+	text-align: center;
+	margin: 1em;
+}
+
+main p {
+	margin: 0 3em;
+	line-height: 1.5;
+}
+
+main hr {
+	margin: 2em 0 2em 15%;
+	width: 70%;
+}
+
+/* Section nous rejoindre sur la page d'acceuil */
+
+.nous_rejoindre {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+	margin-right: 3em;
+}
+
+.button_main {
+	width: 35%;
+	margin: 1em 3em;
+	display: flex;
+	justify-content: center;
+}
+
+.button_main_petit {
+	width: 41%;
+}
+
+/* Section réseau sociaux page d'acceuil */
+
+.div_liens {
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+	margin: 1em 0;
+}
+
+.liens {
+	width: 6%;
+	transition: 0.3s;
+}
+
+.liens_images {
+	width: 100%;
+	object-fit: cover;
+}
+
+.liens:hover {
+	scale: 1.15;
+}
+
+/* Section dernier article sur la page d'acceuil */
+
+.dernier_article {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-evenly;
+}
+
+.dernier_article_div {
+	width: 400px;
+	height: 280px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	border: 2px solid #daf3ff;
+	border-radius: 0.5em;
+	margin: 0.5em;
+	transition: 0.3s;
+	cursor: pointer;
+	box-shadow: 0px 0px 4px #eefaff;
+}
+
+.dernier_article_div p {
+	margin: 0.3em 1em 0 1em;
+}
+
+.dernier_article_div:hover {
+	border: 2px solid #daf3ff;
+	border-radius: 0.5em;
+	box-shadow: 0 0 5px #2196f3, 0 0 10px #2196f3, 0 0 15px #2196f3;
+	scale: 1.05;
+}
+
+/* Section dernier commantaire sur la page d'acceuil */
+
+.dernier_com {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-evenly;
+}
+
+.dernier_com_div {
+	width: 400px;
+	height: 280px;
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	border: 2px solid #daf3ff;
+	border-radius: 0.5em;
+	transition: 0.3s;
+	margin: 0.5em;
+	cursor: pointer;
+	box-shadow: 0px 0px 4px #eefaff;
+}
+
+.dernier_com_div p {
+	margin: 0.3em 1em 0 2em;
+}
+
+.dernier_com_div:hover {
+	border: 2px solid #daf3ff;
+	border-radius: 0.5em;
+	box-shadow: 0 0 5px #2196f3, 0 0 10px #2196f3, 0 0 15px #2196f3;
+	scale: 1.05;
+}
+
+/* Page conexion */
+
+.formulaire_div {
+	text-align: center;
+    margin: 2.5em auto;
+    padding: 1em 0.5em;
+	border: 2px solid #daf3ff;
+	border-radius: 0.5em;
+	width: 70%;
+	transition: 0.3s;
+	box-shadow: 0px 0px 4px #eefaff;
+}
+
+.formulaire_div:hover {
+	box-shadow: 0 0 5px #2196f3, 0 0 10px #2196f3, 0 0 15px #2196f3;
+}
+
+.form-group {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 1em 0;
+}
+
+.form-group-check {
+	display: flex;
+	margin: 1em 0;
+}
+
+.form-group-check label {
+	width: 100%;
+	font-weight: 900;
+	text-align: start;
+}
+
+.form-check {
+	width: 30px;
+	margin: 0 1em;
+}
+
+.form-group label {
+	width: 100%;
+	font-weight: 900;
+}
+
+.form-control {
+	width: 100%;
+	height: 50px;
+	margin: 1em;
+	font-size: 22px;
+}
+
+.form-control-grand {
+	height: 500px;
+}
+
+.form-control:focus {
+	outline: none;
+	border: solid 2px #0a6fbd;
+}
+
+.formulaire_bouton {
+	display: flex;
+	flex-direction: row-reverse;
+	justify-content: space-around;
+}
+
+.formulaire_bouton a {
+	margin-top: 1.4em;
+	text-decoration: none;
+}
+
+.formulaire_bouton a:hover {
+	color: #40a9f0;
+}
+
+.bouton_form {
+	display: flex;
+	font-size: 18px;
+	justify-content: center;
+}
+
+/* Page liste articles */
+
+.article {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	border: 2px solid #daf3ff;
+	border-radius: 0.5em;
+	margin: 3em 10em;
+	transition: 0.3s;
+	box-shadow: 0px 0px 4px #eefaff;
+}
+
+.article p {
+	margin: 0.3em 1em 0 1em;
+}
+
+.article:hover {
+	border: 2px solid #daf3ff;
+	border-radius: 0.5em;
+	box-shadow: 0 0 5px #2196f3, 0 0 10px #2196f3, 0 0 15px #2196f3;
+	scale: 1.05;
+}
+
+.bouton_article {
+	font-size: 18px;
+	width: 15%;
+	margin-left: 80%;
+	justify-content: center;
+}
+
+.article_bouton_admin {
+	display: flex;
+	justify-content: space-evenly;
+}
+
+/* Page contact */
+
+.form-control-contact {
+	height: 8em;
+}
+
+/* Page Oups */
+
+.button_oups {
+	margin: 1em 3em;
+	width: 10%;
+	display: flex;
+	justify-content: center;
+}
+
+/* Page article détail */
+
+.button_article_detail {
+	margin: 1em 3em;
+	width: 14%;
+	display: flex;
+	justify-content: center;
+}
+
+.article_detail_h3 {
+	text-align: start;
+	margin-left: 2.5em;
+	margin-bottom: 0;
+}
+
+.article_detail_date {
+	margin: 0 0 1em 3em;
+}
+
+/* Page modération */
+
+.moderation_button {
+	margin: 1em 3em;
+	width: 7%;
+	display: flex;
+	justify-content: center;
+}
+
+.moderation_button_grand {
+	width: 13%;
+}
+
+/* Page newsleter */
+
+.p_newsleter {
+	margin-top: 2em;
+}
+
+.button_newsleter {
+	width: 18%;
+	display: flex;
+	justify-content: center;
+}
+
+.newsleter_div_button {
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+}
+
+.form-control-contact {
+	height: 8em;
+}
+
+/* Page user */
+
+.button_profil {
+	width: 18%;
+	display: flex;
+	justify-content: center;
+}
+
+.user_div_admin {
+	display: flex;
+	align-items: center;
+	justify-content: space-around;
+}
+
+.user_mdp_lost {
+	color: white;
+	transition: 0.3s;
+}
+
+.user_mdp_lost:hover {
+	color: #2196f3;
+}
+
+footer {
+    margin-top: 3em;
+	padding: 1em;
+	display: flex;
+	flex-direction: column;
+	text-align: center;
+	align-items: center;
+	border-top: solid 2px #daf3ff;
+	border-bottom: solid 2px #daf3ff;
+	box-shadow: 0 -5px 10px #2196f3, 0 -5px 20px #2196f3, 0 -5px 30px #2196f3;
+}

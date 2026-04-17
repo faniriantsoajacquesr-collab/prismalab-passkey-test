@@ -1,0 +1,16 @@
+2026-04-14T10:19:31+02:00	[Error 2]	Undefined variable $mail_host	C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php:47
+[14-Apr-2026 10:19:31 Europe/Paris] PHP Warning:  Undefined variable $mail_host in C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php on line 47
+2026-04-14T10:19:31+02:00	[Error 2]	Undefined variable $mail_port	C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php:48
+[14-Apr-2026 10:19:31 Europe/Paris] PHP Warning:  Undefined variable $mail_port in C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php on line 48
+2026-04-14T10:19:31+02:00	[Error 2]	Undefined variable $mail_user	C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php:51
+[14-Apr-2026 10:19:31 Europe/Paris] PHP Warning:  Undefined variable $mail_user in C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php on line 51
+2026-04-14T10:19:31+02:00	[Error 2]	Undefined variable $mail_password	C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php:52
+[14-Apr-2026 10:19:31 Europe/Paris] PHP Warning:  Undefined variable $mail_password in C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php on line 52
+2026-04-14T10:21:13+02:00	[Error 2]	Undefined variable $mail_host	C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php:48
+[14-Apr-2026 10:21:13 Europe/Paris] PHP Warning:  Undefined variable $mail_host in C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php on line 48
+2026-04-14T10:21:13+02:00	[Error 2]	Undefined variable $mail_port	C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php:49
+[14-Apr-2026 10:21:13 Europe/Paris] PHP Warning:  Undefined variable $mail_port in C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php on line 49
+2026-04-14T10:21:13+02:00	[Error 2]	Undefined variable $mail_user	C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php:52
+[14-Apr-2026 10:21:13 Europe/Paris] PHP Warning:  Undefined variable $mail_user in C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php on line 52
+2026-04-14T10:21:13+02:00	[Error 2]	Undefined variable $mail_password	C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php:53
+[14-Apr-2026 10:21:13 Europe/Paris] PHP Warning:  Undefined variable $mail_password in C:\xampp\htdocs\Prismalab_webPlatforme\_include\_classe\mailengine.class.php on line 53
