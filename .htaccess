@@ -1,5 +1,8 @@
 RewriteEngine On
-RewriteRule ^$ www/ [L]
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
+RewriteBase /
+
+# Si la requête n'est pas déjà pour le dossier www/
+RewriteCond %{REQUEST_URI} !^/www/
+
+# Redirige tout vers le dossier www/
 RewriteRule ^(.*)$ www/$1 [L]
