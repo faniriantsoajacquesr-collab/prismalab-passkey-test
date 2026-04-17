@@ -1,6 +1,6 @@
 <?php
 /** inc_config.php est inclus sur toutes les pages du site **/
-
+error_reporting(E_ALL & ~E_DEPRECATED);
 // 1. Détection de l'environnement
 $isLocal = in_array($_SERVER['HTTP_HOST'] ?? '', ['localhost', '127.0.0.1', '::1']);
 
